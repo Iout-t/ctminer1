@@ -1,0 +1,19 @@
+# Build directories
+build/
+bin/
+obj/
+out/
+
+# CMake artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Compiled objects and binaries
+*.o
+*.a
+*.so
+sha256_max_miner
+core512
+ctminer1
